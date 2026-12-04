@@ -17,7 +17,7 @@ VCore Pawn Code adalah editor Pawn untuk Android yang bisa digunakan untuk menge
 | Aplikasi | Link |
 |---|---|
 | VCore Pawn Code | [Download APK](https://www.mediafire.com/file/8peuxxabx6r7mr7/app-release.apk/file) |
-| VCore Pawn Code CLI & Panel Server | [Download APK](https://www.mediafire.com/file/gk6c2izoq3k3x6b/Vcore+Pawn+Code+Legacy.apk/file) |
+| VCore Pawn Code CLI & Panel Server | [Download APK](https://www.mediafire.com/file/exejluheorfhw1y/Vcore+Pawn+Code+Legacy.apk/file) |
 
 ### Komunitas
 
@@ -50,7 +50,7 @@ VCore Pawn Code is a Pawn editor for Android. It can be used to edit and develop
 | Application | Link |
 |---|---|
 | VCore Pawn Code | [Download APK](https://www.mediafire.com/file/8peuxxabx6r7mr7/app-release.apk/file) |
-| VCore Pawn Code CLI & Server Panel | [Download APK](https://www.mediafire.com/file/gk6c2izoq3k3x6b/Vcore+Pawn+Code+Legacy.apk/file) |
+| VCore Pawn Code CLI & Server Panel | [Download APK](https://www.mediafire.com/file/exejluheorfhw1y/Vcore+Pawn+Code+Legacy.apk/file) |
 
 ### Community
 
